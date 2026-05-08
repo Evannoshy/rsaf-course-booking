@@ -1,0 +1,16 @@
+{
+  "appId": "",
+  "environmentId": "",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:5173",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "courses": { "logicalName": "cr71a_course", "entitySetName": "cr71a_courses" },
+        "bookings": { "logicalName": "cr71a_booking", "entitySetName": "cr71a_bookings" }
+      }
+    }
+  }
+}
